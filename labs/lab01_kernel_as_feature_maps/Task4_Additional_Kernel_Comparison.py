@@ -1,8 +1,8 @@
-import numpy as np
-from sklearn.svm import SVC
+import numpy as np # type: ignore
+from sklearn.svm import SVC # type: ignore
 from data import generate_xor_data
 from visual import plot_2d_data
-from sklearn.metrics import accuracy_score
+from sklearn.metrics import accuracy_score # type: ignore
 
 
 def main():

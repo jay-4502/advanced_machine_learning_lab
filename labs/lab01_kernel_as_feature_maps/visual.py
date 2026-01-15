@@ -1,5 +1,5 @@
-import matplotlib.pyplot as plt
-import numpy as np
+import matplotlib.pyplot as plt # type: ignore
+import numpy as np # type: ignore
 
 def plot_2d_data(X,y,title="Linear Data"):
     plt.scatter(X[:,0],X[:,1],c=y)
