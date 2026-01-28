@@ -65,8 +65,7 @@ ADVANCED_MACHINE_LEARNING_LAB/
 * Kernelized SVMs
 * Additional kernels (Laplacian)
 
-### 🔹 Lab 2: Kernel Matrix and SVM Theory
-
+### 🔹 Lab 2: Soft and Hard Margins SVM
 
 
 ### 🔹 Lab 3: Gaussian Mixture Models
